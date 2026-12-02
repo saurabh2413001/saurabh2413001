@@ -135,7 +135,7 @@ An innovative farmer marketplace designed to connect farmers directly with consu
 
 **Key Features**
 - 👨‍🌾 Direct farmer-to-consumer marketplace
-- 🔐 OTP-based authentication
+- 🔐 OTP-based authentication 
 - 🛒 Product marketplace, cart and order management
 - 🌦️ Weather integration
 - 📊 Government mandi price tracking
