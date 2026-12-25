@@ -56,7 +56,7 @@ I believe consistent problem-solving builds strong engineering fundamentals.
 | 🟠 [LeetCode](https://leetcode.com/u/saurabh_bhati) | **1675** (Peak: 1725) |
 | 🟡 [CodeChef](https://www.codechef.com/users/quick_web_79) | **1624** |
 | 🟡 CodeChef DSA | **2087** |
-| 🔵 [Codeforces](https://codeforces.com/profile/Saurabh2413001) | **1470** |
+| 🔵 [Codeforces](https://codeforces.com/profile/Saurabh2413001) | **1491** |
 | 🟣 [AtCoder](https://atcoder.jp/users/thakur_saurabh) | **1579** |
 <!--RATINGS_END-->
 
