@@ -34,7 +34,7 @@ I enjoy solving challenging problems, building impactful software, exploring AI/
 
 - 🎓 B.Tech IT Student @ AKGEC
 - 🏆 Multiple Hackathon Winner
-- 💻 Competitive Programmer with **1680+ problems solved**
+- 💻 Competitive Programmer with **1785+ problems solved**
 - 👥 Head Coordinator – Open Source & Software R&D Team
 - 🚀 SIH Team Leader Nominee
 - 🌱 Currently exploring System Design, Advanced DSA and Full Stack Development
@@ -53,11 +53,11 @@ I believe consistent problem-solving builds strong engineering fundamentals.
 <!--RATINGS_START-->
 | Platform | Rating |
 |:---:|:---:|
-| 🟠 [LeetCode](https://leetcode.com/u/saurabh_bhati) | **1675** (Peak: 1725) |
-| 🟡 [CodeChef](https://www.codechef.com/users/quick_web_79) | **1639** |
+| 🟠 [LeetCode](https://leetcode.com/u/Saurabh2413001/) | **1878** (Knight) |
+| 🟡 [CodeChef](https://www.codechef.com/users/quick_web_79) | **1639** | (3 star)
 | 🟡 CodeChef DSA | **2087** |
-| 🔵 [Codeforces](https://codeforces.com/profile/Saurabh2413001) | **1569** |
-| 🟣 [AtCoder](https://atcoder.jp/users/thakur_saurabh) | **1634** |
+| 🔵 [Codeforces](https://codeforces.com/profile/Saurabh2413001) | **1569** | (Specialist)
+| 🟣 [AtCoder](https://atcoder.jp/users/thakur_saurabh) | **1634** | (2 Kyu)
 <!--RATINGS_END-->
 
 <br/>
