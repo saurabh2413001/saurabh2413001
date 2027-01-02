@@ -14,7 +14,7 @@ README = ROOT / "README.md"
 CACHE = ROOT / "ratings.json"
 
 USERS = {
-    "leetcode": "saurabh_bhati",
+    "leetcode": "Saurabh2413001",
     "codeforces": "Saurabh2413001",
     "codechef": "quick_web_79",
     "atcoder": "thakur_saurabh",
@@ -22,11 +22,11 @@ USERS = {
 
 # Used only on the very first run / if a fetch fails before any cache exists
 DEFAULTS = {
-    "leetcode": {"rating": 1674, "peak": 1725},
-    "codechef": {"rating": 1557},
+    "leetcode": {"rating": 1878, "peak": 1878},
+    "codechef": {"rating": 1639},
     "codechef_dsa": {"rating": 2087},  # no public API -> stays static
-    "codeforces": {"rating": 1356},
-    "atcoder": {"rating": 1375},
+    "codeforces": {"rating": 1569},
+    "atcoder": {"rating": 1684},
 }
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (rating-updater)"}
